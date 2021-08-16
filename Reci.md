@@ -1,7 +1,11 @@
 # Reci
 
-updated swift-doc test comment
+Data Stucture for a recipe
 
 ``` swift
-public class Reci
+public class Reci: Codable
 ```
+
+## Inheritance
+
+`Codable`
