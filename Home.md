@@ -21,5 +21,5 @@ public init(photo: UIImage)
 ### `photo`
 
 ``` swift
-public let photo: Data
+public var photo: Data
 ```
