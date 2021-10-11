@@ -1,5 +1,7 @@
 # Ingredient
 
+Ingredient object that can be added to Recips.
+
 ``` swift
 struct Ingredient: Identifiable, Codable 
 ```

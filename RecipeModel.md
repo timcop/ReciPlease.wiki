@@ -1,5 +1,7 @@
 # RecipeModel
 
+Recipe Model that contains all recipes and current selected recipe.
+
 ``` swift
 class RecipeModel: ObservableObject, Codable 
 ```

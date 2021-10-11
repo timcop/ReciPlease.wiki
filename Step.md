@@ -1,5 +1,7 @@
 # Step
 
+Step object that can be added to a Recipe.
+
 ``` swift
 struct Step: Identifiable, Codable
 ```

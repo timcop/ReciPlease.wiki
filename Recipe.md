@@ -1,5 +1,7 @@
 # Recipe
 
+Recipe object that is displayed by the app.
+
 ``` swift
 class Recipe: ObservableObject, Identifiable, Codable 
 ```

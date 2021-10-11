@@ -28,6 +28,8 @@ let parent: ImagePicker
 
 ### `imagePickerController(_:didFinishPickingMediaWithInfo:)`
 
+Brings up the image picker for the user.
+
 ``` swift
 func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey: Any]) 
 ```

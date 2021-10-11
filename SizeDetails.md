@@ -1,5 +1,7 @@
 # SizeDetails
 
+Size details of product.
+
 ``` swift
 struct SizeDetails : Codable 
 ```

@@ -1,5 +1,7 @@
 # Product
 
+Countdown product struct which conforms to the JSON format of retrieved countdown products.
+
 ``` swift
 struct Product:Identifiable, Codable 
 ```

@@ -100,6 +100,9 @@ var body: some View
 
 ### `loadImage()`
 
+When an image is selected, this selected
+image is loaded into the slected recipes image field.
+
 ``` swift
 func loadImage() 
 ```

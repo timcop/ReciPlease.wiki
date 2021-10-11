@@ -1,5 +1,7 @@
 # PictureView
 
+View that easily fornats the images selected by the user.
+
 ``` swift
 struct PictureView: View 
 ```

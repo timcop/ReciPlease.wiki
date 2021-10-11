@@ -1,5 +1,7 @@
 # PriceDetails
 
+Price details of product.
+
 ``` swift
 struct PriceDetails : Codable 
 ```

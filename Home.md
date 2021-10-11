@@ -1,7 +1,9 @@
 # Types
 
-  - [Recipe](./Recipe)
-  - [RecipeModel](./RecipeModel)
+  - [Recipe](./Recipe):
+    Recipe object that is displayed by the app.
+  - [RecipeModel](./RecipeModel):
+    Recipe Model that contains all recipes and current selected recipe.
   - [ImagePicker.Coordinator](./ImagePicker_Coordinator)
   - [Product.CodingKeys](./Product_CodingKeys)
   - [Img.CodingKeys](./Img_CodingKeys)
@@ -11,12 +13,18 @@
   - [FailableDecodable](./FailableDecodable)
   - [ProductsResponse](./ProductsResponse)
   - [ProductRef](./ProductRef)
-  - [Product](./Product)
-  - [Img](./Img)
-  - [PriceDetails](./PriceDetails)
-  - [SizeDetails](./SizeDetails)
-  - [Ingredient](./Ingredient)
-  - [Step](./Step)
+  - [Product](./Product):
+    Countdown product struct which conforms to the JSON format of retrieved countdown products.
+  - [Img](./Img):
+    struct to deal with product images.
+  - [PriceDetails](./PriceDetails):
+    Price details of product.
+  - [SizeDetails](./SizeDetails):
+    Size details of product.
+  - [Ingredient](./Ingredient):
+    Ingredient object that can be added to Recips.
+  - [Step](./Step):
+    Step object that can be added to a Recipe.
   - [ReciPleaseApp](./ReciPleaseApp)
   - [LoadingView](./LoadingView)
   - [ContentView](./ContentView):
@@ -41,7 +49,10 @@
   - [EditStepView](./EditStepView):
     This is the view for editing steps within the method,
     Features a textEditor for inputing a step and buttons for cancel/submit.
-  - [ImagePicker](./ImagePicker)
+  - [ImagePicker](./ImagePicker):
+    Allows the user to select an image from their gallery to be presented as the Recipe imgage.
+    Controlled by a .onTapGesture that sets showingImagePicker to true,
+    in the newAddRecipeView and RecipeDetailView when editing.
   - [IngredientListView](./IngredientListView):
     This is the view for displaying the ingredient information.
     Displays the name and quantity of the ingredient in a list, as well as
@@ -50,7 +61,8 @@
     This view displays the steps within the method.
     Each step has a bullet point followed by the string for the step.
     Features two buttons next to each step if the view is in edit mode.
-  - [PictureView](./PictureView)
+  - [PictureView](./PictureView):
+    View that easily fornats the images selected by the user.
   - [RecipeDetailView](./RecipeDetailView):
     Displays a detailed view of the current recipe.
     Features an edit button where the user is able to change the fields for their recipe.
@@ -69,7 +81,8 @@
     Searches the www.countdown.co.nz api for a product(s) containing the search text.
     The returned products are then displayed as a List, with onTapGesture setting the currentIngredient.product
     to the product tapped on.
-  - [AsyncImageHack](./AsyncImageHack)
+  - [AsyncImageHack](./AsyncImageHack):
+    Loads an image from a URL -  In the countdown website returns a URL for a certain product image
   - [newAddRecipeView](./newAddRecipeView):
     newAddRecipeView creates a View for which to add recipes.
     Lets users: Enter an image by calling ImagePicker, enter an ingredient/step
@@ -81,7 +94,9 @@
 
   - [getProducts(searchTerm:​)](./getProducts\(searchTerm_\))
   - [completionHandler(value:​)](./completionHandler\(value_\))
-  - [rotateImage(image:​)](./rotateImage\(image_\))
+  - [rotateImage(image:​)](./rotateImage\(image_\)):
+    If an image is the wrong orientation when it is loaded from core date the
+    rotateImage function corrects the orientation.
 
 # Global Variables
 

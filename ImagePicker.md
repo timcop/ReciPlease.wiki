@@ -1,5 +1,9 @@
 # ImagePicker
 
+Allows the user to select an image from their gallery to be presented as the Recipe imgage.
+Controlled by a .onTapGesture that sets showingImagePicker to true,
+in the newAddRecipeView and RecipeDetailView when editing.
+
 ``` swift
 struct ImagePicker: UIViewControllerRepresentable 
 ```

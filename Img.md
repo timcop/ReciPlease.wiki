@@ -1,5 +1,7 @@
 # Img
 
+struct to deal with product images.
+
 ``` swift
 struct Img:Codable 
 ```
