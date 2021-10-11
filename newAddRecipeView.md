@@ -78,12 +78,6 @@ ingredient and method.
 @State var editingRecipe = true
 ```
 
-### `showingImagePicker`
-
-``` swift
-@State private var showingImagePicker = false
-```
-
 ### `inputImage`
 
 ``` swift
@@ -94,12 +88,6 @@ ingredient and method.
 
 ``` swift
 @State var image: Image? 
-```
-
-### `isTextFieldFocused`
-
-``` swift
-@FocusState private var isTextFieldFocused: Bool
 ```
 
 ### `body`

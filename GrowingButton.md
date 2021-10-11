@@ -10,14 +10,6 @@ struct GrowingButton: ButtonStyle
 
 `ButtonStyle`
 
-## Properties
-
-### `isEnabled`
-
-``` swift
-@Environment(\.isEnabled) private var isEnabled: Bool
-```
-
 ## Methods
 
 ### `makeBody(configuration:)`

@@ -22,12 +22,6 @@ let url: URL?
 @ViewBuilder let content: (AsyncImagePhase) -> Content
 ```
 
-### `currentUrl`
-
-``` swift
-@State private var currentUrl: URL?
-```
-
 ### `body`
 
 ``` swift

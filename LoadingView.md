@@ -10,12 +10,6 @@ struct LoadingView: View
 
 ## Properties
 
-### `isLoading`
-
-``` swift
-@State private var isLoading = false
-```
-
 ### `body`
 
 ``` swift

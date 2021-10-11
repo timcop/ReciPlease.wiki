@@ -27,12 +27,6 @@ struct SearchProductsView: View
 var productsModel 
 ```
 
-### `products`
-
-``` swift
-@State private var products 
-```
-
 ### `hasSearched`
 
 ``` swift

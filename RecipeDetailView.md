@@ -99,12 +99,6 @@ struct RecipeDetailView: View
 @State var showingDeleteConfirmation = false
 ```
 
-### `showingImagePicker`
-
-``` swift
-@State private var showingImagePicker = false
-```
-
 ### `inputImage`
 
 ``` swift
